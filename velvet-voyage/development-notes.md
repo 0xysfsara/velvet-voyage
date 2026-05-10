@@ -1,4 +1,4 @@
 # velvet-voyage
 
-Development progress: step 6 of 9.
+Development progress: step 7 of 9.
 Language: javascript.
